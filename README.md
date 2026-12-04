@@ -16,7 +16,7 @@ Published by [WellStanding](https://wellstanding.com/), a certified payroll fili
 
 ## Primary sources
 
-- DIR public works project registration (PWC-100): https://www.dir.ca.gov/public-works/projects.html
+- DIR public works project registration (PWC-100): https://www.dir.ca.gov/Public-Works/PublicWorks.html (search at https://services.dir.ca.gov/pw)
 - DIR approved labor compliance programs: https://www.dir.ca.gov/lcp/lcplist.asp
 - DIR Labor Commissioner reports: https://www.dir.ca.gov/dlse/dlsereports.htm
 - DAS California Apprenticeship Council meetings: https://www.dir.ca.gov/das/DASMeetings2024.html
