@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "California public works and prevailing wage open data"
+authors:
+  - name: "WellStanding"
+    website: "https://wellstanding.com/"
+url: "https://wellstanding.com/data/california-public-works-activity/"
+repository-code: "https://github.com/BaseClimate/california-public-works-activity"
+license: CC-BY-4.0
+type: dataset
+keywords: [California, public works, prevailing wage, certified payroll, DIR, PWC-100, labor compliance]

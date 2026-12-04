@@ -1,0 +1,311 @@
+{
+  "name": "california-public-works-activity",
+  "title": "California public works and prevailing wage open data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://wellstanding.com/data/california-public-works-activity/",
+  "resources": [
+    {
+      "name": "california-apprenticeship-numbers",
+      "path": "data/california-apprenticeship-numbers.csv",
+      "title": "California active apprentices by quarter",
+      "description": "Active apprentices and new registrations by quarter, from DAS Chief's reports to the California Apprenticeship Council.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "homepage": "https://wellstanding.com/data/california-apprenticeship-numbers/",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter_end",
+            "type": "string"
+          },
+          {
+            "name": "report_meeting",
+            "type": "string"
+          },
+          {
+            "name": "active_apprentices_this_council",
+            "type": "string"
+          },
+          {
+            "name": "active_apprentices_california_total",
+            "type": "string"
+          },
+          {
+            "name": "new_registrations_reinstatements_this_council",
+            "type": "string"
+          },
+          {
+            "name": "new_registrations_reinstatements_california_total",
+            "type": "string"
+          },
+          {
+            "name": "change_active_this_council_from_prior_quarter",
+            "type": "string"
+          },
+          {
+            "name": "change_active_california_total_from_prior_quarter",
+            "type": "string"
+          },
+          {
+            "name": "report_url",
+            "type": "string"
+          },
+          {
+            "name": "listing_page",
+            "type": "string"
+          }
+        ]
+      },
+      "rows": 12
+    },
+    {
+      "name": "california-awarding-body-certified-payroll-portals",
+      "path": "data/california-awarding-body-certified-payroll-portals.csv",
+      "title": "Certified payroll portals by California awarding body",
+      "description": "Which portal each large California awarding body uses for certified payroll, read from each agency's own page.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "homepage": "https://wellstanding.com/data/california-awarding-body-certified-payroll-portals/",
+      "schema": {
+        "fields": [
+          {
+            "name": "awarding_body",
+            "type": "string"
+          },
+          {
+            "name": "portal",
+            "type": "string"
+          },
+          {
+            "name": "portal_vendor",
+            "type": "string"
+          },
+          {
+            "name": "portal_frequency_stated",
+            "type": "string"
+          },
+          {
+            "name": "also_file_with_dir",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "page_read_date",
+            "type": "string"
+          },
+          {
+            "name": "frequency_source_url",
+            "type": "string"
+          },
+          {
+            "name": "additional_source_urls",
+            "type": "string"
+          }
+        ]
+      },
+      "rows": 12
+    },
+    {
+      "name": "california-labor-compliance-programs",
+      "path": "data/california-labor-compliance-programs.csv",
+      "title": "DIR-approved labor compliance programs",
+      "description": "Every labor compliance program on DIR's approved list, with the number of projects in WellStanding's collection.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "homepage": "https://wellstanding.com/data/california-labor-compliance-programs/",
+      "schema": {
+        "fields": [
+          {
+            "name": "lcp_id",
+            "type": "string"
+          },
+          {
+            "name": "program_name",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "approved_date",
+            "type": "string"
+          },
+          {
+            "name": "legacy_program",
+            "type": "string"
+          },
+          {
+            "name": "dir_note",
+            "type": "string"
+          },
+          {
+            "name": "projects_in_wellstanding_collection",
+            "type": "string"
+          },
+          {
+            "name": "collection_start",
+            "type": "string"
+          },
+          {
+            "name": "collection_end",
+            "type": "string"
+          },
+          {
+            "name": "dir_data_as_of",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      },
+      "rows": 195
+    },
+    {
+      "name": "california-prevailing-wage-enforcement",
+      "path": "data/california-prevailing-wage-enforcement.csv",
+      "title": "California Labor Commissioner public works enforcement figures",
+      "description": "Public Works Unit cases, assessments and collections by fiscal year, from DIR Bureau of Field Enforcement reports.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "homepage": "https://wellstanding.com/data/california-prevailing-wage-enforcement/",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "string"
+          },
+          {
+            "name": "report_url",
+            "type": "string"
+          },
+          {
+            "name": "activities_table_pdf_page",
+            "type": "string"
+          },
+          {
+            "name": "cases_opened_for_audit",
+            "type": "string"
+          },
+          {
+            "name": "cases_closed",
+            "type": "string"
+          },
+          {
+            "name": "civil_wage_and_penalty_assessments_issued",
+            "type": "string"
+          },
+          {
+            "name": "settlements",
+            "type": "string"
+          },
+          {
+            "name": "debarments_signed",
+            "type": "string"
+          },
+          {
+            "name": "wages_assessed",
+            "type": "string"
+          },
+          {
+            "name": "wages_collected",
+            "type": "string"
+          },
+          {
+            "name": "penalties_assessed",
+            "type": "string"
+          },
+          {
+            "name": "penalties_collected",
+            "type": "string"
+          },
+          {
+            "name": "prevailing_wages_assessed",
+            "type": "string"
+          },
+          {
+            "name": "prevailing_wages_collected",
+            "type": "string"
+          },
+          {
+            "name": "training_funds_assessed",
+            "type": "string"
+          },
+          {
+            "name": "training_funds_collected",
+            "type": "string"
+          },
+          {
+            "name": "penalties_lc_1777_7_assessed",
+            "type": "string"
+          },
+          {
+            "name": "penalties_lc_1777_7_collected",
+            "type": "string"
+          },
+          {
+            "name": "wage_basis_in_report",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "string"
+          },
+          {
+            "name": "listing_page",
+            "type": "string"
+          },
+          {
+            "name": "debarment_wording_in_report",
+            "type": "string"
+          }
+        ]
+      },
+      "rows": 7
+    },
+    {
+      "name": "california-public-works-activity",
+      "path": "data/california-public-works-activity.csv",
+      "title": "California public works project registrations (DIR PWC-100), aggregated",
+      "description": "Aggregate counts from WellStanding's collection of DIR PWC-100 project registration data: projects by awarding body, county, license classification and calendar quarter. No contractor names or contact data.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "homepage": "https://wellstanding.com/data/california-public-works-activity/",
+      "schema": {
+        "fields": [
+          {
+            "name": "table",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "string"
+          },
+          {
+            "name": "window_start",
+            "type": "string"
+          },
+          {
+            "name": "window_end",
+            "type": "string"
+          }
+        ]
+      },
+      "rows": 355
+    }
+  ]
+}
